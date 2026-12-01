@@ -11,6 +11,7 @@
 | [0036-valid-sudoku](https://github.com/Hesenberg-25/LeetCode/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/Hesenberg-25/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Hesenberg-25/LeetCode/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/Hesenberg-25/LeetCode/tree/master/0046-permutations) |
 | [0055-jump-game](https://github.com/Hesenberg-25/LeetCode/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/Hesenberg-25/LeetCode/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/Hesenberg-25/LeetCode/tree/master/0063-unique-paths-ii) |
@@ -721,6 +722,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Hesenberg-25/LeetCode/tree/master/0022-generate-parentheses) |
+| [0046-permutations](https://github.com/Hesenberg-25/LeetCode/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/Hesenberg-25/LeetCode/tree/master/0077-combinations) |
 ## Bidirectional Search
 |  |

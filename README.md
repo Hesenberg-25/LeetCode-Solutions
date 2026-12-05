@@ -53,6 +53,7 @@
 | [1267-count-servers-that-communicate](https://github.com/Hesenberg-25/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Hesenberg-25/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Hesenberg-25/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1472-design-browser-history](https://github.com/Hesenberg-25/LeetCode/tree/master/1472-design-browser-history) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/Hesenberg-25/LeetCode/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1631-path-with-minimum-effort](https://github.com/Hesenberg-25/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Hesenberg-25/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -148,6 +149,7 @@
 | [0460-lfu-cache](https://github.com/Hesenberg-25/LeetCode/tree/master/0460-lfu-cache) |
 | [0876-middle-of-the-linked-list](https://github.com/Hesenberg-25/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [1367-linked-list-in-binary-tree](https://github.com/Hesenberg-25/LeetCode/tree/master/1367-linked-list-in-binary-tree) |
+| [1472-design-browser-history](https://github.com/Hesenberg-25/LeetCode/tree/master/1472-design-browser-history) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Hesenberg-25/LeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Hesenberg-25/LeetCode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Recursion
@@ -245,6 +247,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Hesenberg-25/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Hesenberg-25/LeetCode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Hesenberg-25/LeetCode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1472-design-browser-history](https://github.com/Hesenberg-25/LeetCode/tree/master/1472-design-browser-history) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Hesenberg-25/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2104-sum-of-subarray-ranges](https://github.com/Hesenberg-25/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Hesenberg-25/LeetCode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -296,6 +299,7 @@
 | [0460-lfu-cache](https://github.com/Hesenberg-25/LeetCode/tree/master/0460-lfu-cache) |
 | [0901-online-stock-span](https://github.com/Hesenberg-25/LeetCode/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Hesenberg-25/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1472-design-browser-history](https://github.com/Hesenberg-25/LeetCode/tree/master/1472-design-browser-history) |
 ## Queue
 |  |
 | ------- |
@@ -583,10 +587,12 @@
 | [0295-find-median-from-data-stream](https://github.com/Hesenberg-25/LeetCode/tree/master/0295-find-median-from-data-stream) |
 | [0901-online-stock-span](https://github.com/Hesenberg-25/LeetCode/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Hesenberg-25/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1472-design-browser-history](https://github.com/Hesenberg-25/LeetCode/tree/master/1472-design-browser-history) |
 ## Doubly-Linked List
 |  |
 | ------- |
 | [0460-lfu-cache](https://github.com/Hesenberg-25/LeetCode/tree/master/0460-lfu-cache) |
+| [1472-design-browser-history](https://github.com/Hesenberg-25/LeetCode/tree/master/1472-design-browser-history) |
 ## Bucket Sort
 |  |
 | ------- |

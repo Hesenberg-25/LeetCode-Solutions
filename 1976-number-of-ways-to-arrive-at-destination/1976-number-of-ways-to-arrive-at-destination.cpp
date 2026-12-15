@@ -34,6 +34,6 @@ public:
             }
         }
 
-        return ways[n - 1];
+        return static_cast<int>(ways[n - 1]);
     }
 };

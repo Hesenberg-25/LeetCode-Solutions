@@ -53,6 +53,7 @@
 | [1254-number-of-closed-islands](https://github.com/Hesenberg-25/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Hesenberg-25/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Hesenberg-25/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Hesenberg-25/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Hesenberg-25/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1472-design-browser-history](https://github.com/Hesenberg-25/LeetCode/tree/master/1472-design-browser-history) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/Hesenberg-25/LeetCode/tree/master/1559-detect-cycles-in-2d-grid) |
@@ -227,6 +228,7 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Hesenberg-25/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Hesenberg-25/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/Hesenberg-25/LeetCode/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Hesenberg-25/LeetCode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/Hesenberg-25/LeetCode/tree/master/3739-count-subarrays-with-majority-element-ii) |
@@ -291,6 +293,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Hesenberg-25/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0239-sliding-window-maximum](https://github.com/Hesenberg-25/LeetCode/tree/master/0239-sliding-window-maximum) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Hesenberg-25/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Hesenberg-25/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Binary Search
 |  |
 | ------- |

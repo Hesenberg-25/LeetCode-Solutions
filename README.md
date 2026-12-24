@@ -197,6 +197,7 @@
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Hesenberg-25/LeetCode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Hesenberg-25/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/Hesenberg-25/LeetCode/tree/master/2251-number-of-flowers-in-full-bloom) |
+| [2262-total-appeal-of-a-string](https://github.com/Hesenberg-25/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Hesenberg-25/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Hesenberg-25/LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Hesenberg-25/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -290,6 +291,7 @@
 | [1957-delete-characters-to-make-fancy-string](https://github.com/Hesenberg-25/LeetCode/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Hesenberg-25/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Hesenberg-25/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2262-total-appeal-of-a-string](https://github.com/Hesenberg-25/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Hesenberg-25/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Hesenberg-25/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Hesenberg-25/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -381,6 +383,7 @@
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Hesenberg-25/LeetCode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/Hesenberg-25/LeetCode/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Hesenberg-25/LeetCode/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2262-total-appeal-of-a-string](https://github.com/Hesenberg-25/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [3665-twisted-mirror-path-count](https://github.com/Hesenberg-25/LeetCode/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/Hesenberg-25/LeetCode/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Hesenberg-25/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
